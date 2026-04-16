@@ -1,0 +1,26 @@
+{
+  "placeholder": "Forrest Gump — Scrum Master",
+  "erfahrungen": [
+    {
+      "zeitraum": "02/2024 – 08/2024",
+      "schwerpunkt": "Aufbau einer Shrimping-Plattform für Tiefseeoperationen im Golf von Mexiko",
+      "firma": "Bubba Gump Shrimp Co.",
+      "taetigkeiten": "**Gesamt-Projektgröße:** > 500 PT\n**Rolle im Projekt:** Agiler Coach\n**Genaue Tätigkeiten:**\n- Einführung agiler Methoden im Shrimping-Betrieb\n- Moderation von Retrospektiven nach jedem Fangeinsatz\n- Coaching des Decksmannschaft-Teams\n**Ergebnis:** Erfolgreiche Einführung von Scrum in 3 Fischerteams\nMehr Infos: [Projektseite](https://example.com/bubbagump)",
+      "tools": "**Frameworks:** Scrum, Kanban\n**Tools:** Confluence, Jira, Miro"
+    },
+    {
+      "zeitraum": "07/2023 – 12/2023",
+      "schwerpunkt": "Koordination mehrerer Ping-Pong-Turniere auf internationalem Niveau",
+      "firma": "US Army Table Tennis Division",
+      "taetigkeiten": "**Gesamt-Projektgröße:** > 500 PT\n**Rolle im Projekt:** Agiler Coach\n**Genaue Tätigkeiten:** Begleitung von 2 parallelen Wettkampf-Teams, Trainingsplanung, Stakeholder-Kommunikation mit Teamleitung\n**Ergebnis:** Steigerung der Team-Performance um 30%",
+      "tools": "**Frameworks:** Scrum\n**Tools:** Confluence, Jira, Miro"
+    },
+    {
+      "zeitraum": "03/2022 – 06/2023",
+      "schwerpunkt": "Transformation der Lauf-Logistik auf eine moderne Cross-Country-Architektur",
+      "firma": "Gump Running Co., Alabama",
+      "taetigkeiten": "**Gesamt-Projektgröße:** > 10.000 PT\n**Rolle im Projekt:** Scrum Master und Agiler Coach\n**Genaue Tätigkeiten:** Aufbau und Begleitung von 5 Scrum-Teams quer durch die USA, Einführung von SAFe, PI-Planning Moderation\n**Ergebnis:** Sehr früh eine vergleichsweise hohe Velocity erreicht — von Alabama bis zur Pazifikküste\nDokumentation: [Lauf-Wiki](https://example.com/running)",
+      "tools": "**Frameworks:** Scrum, SAFe\n**Tools:** Confluence, Jira, Conceptboard, Miro"
+    }
+  ]
+}
